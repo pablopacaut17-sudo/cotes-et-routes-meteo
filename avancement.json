@@ -28,18 +28,49 @@
    2002,
    2001,
    2000
+  ],
+  "VOBL": [
+   2007,
+   2006,
+   2005,
+   2004,
+   2003,
+   2002,
+   2001,
+   2000
+  ],
+  "LTFJ": [
+   2009,
+   2007,
+   2004,
+   2002,
+   2001,
+   2000
+  ],
+  "SBGR": [
+   2008,
+   2004,
+   2000
+  ],
+  "LOWW": [
+   2005
+  ],
+  "EDDB": [
+   2008,
+   2004,
+   2000
   ]
  },
  "source": "Iowa Environmental Mesonet (Iowa State University), archive ASOS/METAR, accès libre",
  "aeroports_prevus": 110,
- "aeroports_ranges": 44,
- "aeroports_restants": 67,
- "restants": 67,
- "fichiers": 1160,
- "bulletins": 14494988,
- "taille_mo": 250.2,
+ "aeroports_ranges": 90,
+ "aeroports_restants": 21,
+ "restants": 21,
+ "fichiers": 2384,
+ "bulletins": 31101194,
+ "taille_mo": 500.5,
  "plein": false,
  "sans_donnees": [],
- "maj": "2026-12-08 09:32 UTC",
+ "maj": "2026-12-08 12:34 UTC",
  "etat": "rattrapage en cours"
 }
