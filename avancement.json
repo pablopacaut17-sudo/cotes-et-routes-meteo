@@ -315,17 +315,80 @@
   ],
   "EDDP": [
    2008,
-   2004
+   2004,
+   2000
+  ],
+  "ELLX": [
+   2008,
+   2006,
+   2005,
+   2004,
+   2000
+  ],
+  "LBSF": [
+   2004,
+   2000
+  ],
+  "EVRA": [
+   2008,
+   2006,
+   2005,
+   2004,
+   2000
+  ],
+  "LIMF": [
+   2005
+  ],
+  "OMDW": [
+   2009,
+   2008,
+   2007,
+   2006,
+   2005,
+   2004,
+   2003,
+   2002,
+   2001,
+   2000
+  ],
+  "ZGSD": [
+   2025,
+   2024,
+   2023,
+   2022,
+   2021,
+   2020,
+   2019,
+   2018,
+   2017,
+   2016,
+   2015,
+   2012,
+   2011,
+   2010,
+   2009,
+   2008,
+   2007,
+   2006,
+   2005,
+   2004,
+   2003,
+   2002,
+   2001,
+   2000
+  ],
+  "LIRA": [
+   2005
   ]
  },
  "source": "Iowa Environmental Mesonet (Iowa State University), archive ASOS/METAR, accès libre",
  "aeroports_prevus": 350,
- "aeroports_ranges": 175,
- "aeroports_restants": 145,
- "restants": 145,
- "fichiers": 4549,
- "bulletins": 56771482,
- "taille_mo": 893.0,
+ "aeroports_ranges": 250,
+ "aeroports_restants": 70,
+ "restants": 70,
+ "fichiers": 6502,
+ "bulletins": 81748484,
+ "taille_mo": 1293.1,
  "plein": false,
  "sans_donnees": [
   "FMMU",
@@ -360,6 +423,6 @@
   "TFFG",
   "YMMB"
  ],
- "maj": "2026-12-08 17:48 UTC",
+ "maj": "2026-12-08 21:16 UTC",
  "etat": "rattrapage en cours"
 }
