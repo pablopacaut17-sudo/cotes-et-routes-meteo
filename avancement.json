@@ -470,7 +470,7 @@
  "restants": 0,
  "fichiers": 8329,
  "bulletins": 105052632,
- "taille_mo": 1655.0,
+ "taille_mo": 1655.1,
  "plein": false,
  "sans_donnees": [
   "FMMU",
@@ -505,6 +505,6 @@
   "TFFG",
   "YMMB"
  ],
- "maj": "2026-12-19 04:15 UTC",
+ "maj": "2026-12-19 07:40 UTC",
  "etat": "complet"
 }
